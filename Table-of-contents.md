@@ -6,7 +6,7 @@ Here you will find all our up-to-date tips, tricks and protocols for working and
 **1. General lab management**
 ------------------------------------
 
-1.1 [[Printers]].  
+1.1 [[Printers]]   
 1.2 [[Equipment]]
 1.3 [[Computers]]
 1.4 [[Ordering and reimbursements]]
