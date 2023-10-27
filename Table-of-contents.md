@@ -24,18 +24,18 @@ Here you will find all our up-to-date tips, tricks and protocols for working and
 **3. Computational work**
 ------------------------------------
 
-_Code basics_
+_Code basics_   
 3.1.1 [[How to document your code]]   
 
-_Using the CHTC_
+_Using the CHTC_   
 3.2.1 [[Getting your account set up]]   
 3.2.2 [[CHTC basic tips and tricks]]   
 
-_Data storage_
+_Data storage_   
 3.3.1 [[Options for UWM]]   
 3.3.2 [[Interfacing with the CHTC]]   
 
-_Tutorials and protocols_
+_Tutorials and protocols_   
 3.4.1 [[MycotoolsDB]]   
 
 **4. Wet lab work**
